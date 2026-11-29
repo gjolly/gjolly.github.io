@@ -6,8 +6,17 @@
     <description>Recent content in Blogs on Gauthier Jolly</description>
     <generator>Hugo -- 0.170.1</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 30 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:26:41 +0100</lastBuildDate>
     <atom:link href="https://gjolly.fr/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Measured Boot</title>
+      <link>https://gjolly.fr/blog/measured-boot/</link>
+      <pubDate>Sun, 29 Nov 2026 15:26:41 +0100</pubDate>
+      <guid>https://gjolly.fr/blog/measured-boot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;I wrote this post myself and used AI to check the grammar and syntax.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;I want to clarify what secure boot and measured boot are. I often find that people do not understand secure boot at all. They tend to hear &amp;ldquo;secure&amp;rdquo; and think, &amp;ldquo;This is what I need.&amp;rdquo; Who doesn&amp;rsquo;t want their system to be secure, after all?&lt;/p&gt;
+&lt;p&gt;Then come all these stories about TPMs. Remember? The thing that prevented older PCs from upgrading to Windows 11 because it was now mandatory. Some very technical individual might have heard of &amp;ldquo;measured&amp;rdquo; boot and might even know that it is related to TPMs. Often, these people think that it&amp;rsquo;s an additional security layer on top of secure boot. Or even — I&amp;rsquo;ve heard that one before — a requirement for secure boot. All of this is mostly wrong, and this is why I&amp;rsquo;m writing this post.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Troubleshooting USB speed issues with Claude Code</title>
       <link>https://gjolly.fr/blog/usb-cable-bottleneck/</link>
