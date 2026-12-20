@@ -4,10 +4,20 @@
     <title>Linux on Gauthier Jolly</title>
     <link>https://gjolly.fr/tags/linux/</link>
     <description>Recent content in Linux on Gauthier Jolly</description>
-    <generator>Hugo -- 0.170.1</generator>
+    <generator>Hugo -- 0.172.4</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 30 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:00:00 +0000</lastBuildDate>
     <atom:link href="https://gjolly.fr/tags/linux/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Measured boot on my personal laptop</title>
+      <link>https://gjolly.fr/blog/nixos-measured-boot/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>https://gjolly.fr/blog/nixos-measured-boot/</guid>
+      <description>&lt;p&gt;&lt;em&gt;I wrote this post myself and used AI to verify my claims and check the grammar and syntax.&lt;/em&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Ever since I started working on a TPM-backed full disk encryption (FDE) solution for Ubuntu on Azure a few years ago, I&amp;rsquo;ve always wanted to apply the same setup on my local machine.&lt;/p&gt;
+&lt;p&gt;As described in &lt;a href=&#34;https://gjolly.fr/blog/measured-boot/&#34;&gt;my other post&lt;/a&gt;, measured boot allows you to record boot events one by one as they happen in append-only registers that live inside a TPM. These registers can then be used to seal and unseal secrets.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Troubleshooting USB speed issues with Claude Code</title>
       <link>https://gjolly.fr/blog/usb-cable-bottleneck/</link>

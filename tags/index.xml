@@ -4,10 +4,38 @@
     <title>Tags on Gauthier Jolly</title>
     <link>https://gjolly.fr/tags/</link>
     <description>Recent content in Tags on Gauthier Jolly</description>
-    <generator>Hugo -- 0.170.1</generator>
+    <generator>Hugo -- 0.172.4</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 30 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:00:00 +0000</lastBuildDate>
     <atom:link href="https://gjolly.fr/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Boot</title>
+      <link>https://gjolly.fr/tags/boot/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>https://gjolly.fr/tags/boot/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>https://gjolly.fr/tags/linux/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>https://gjolly.fr/tags/linux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>NixOS</title>
+      <link>https://gjolly.fr/tags/nixos/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>https://gjolly.fr/tags/nixos/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>UEFI</title>
+      <link>https://gjolly.fr/tags/uefi/</link>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+      <guid>https://gjolly.fr/tags/uefi/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Hardware</title>
       <link>https://gjolly.fr/tags/hardware/</link>
@@ -20,13 +48,6 @@
       <link>https://gjolly.fr/tags/homelab/</link>
       <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
       <guid>https://gjolly.fr/tags/homelab/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Linux</title>
-      <link>https://gjolly.fr/tags/linux/</link>
-      <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://gjolly.fr/tags/linux/</guid>
       <description></description>
     </item>
     <item>
@@ -118,13 +139,6 @@
       <link>https://gjolly.fr/tags/debian/</link>
       <pubDate>Thu, 25 Sep 2025 11:30:00 +0100</pubDate>
       <guid>https://gjolly.fr/tags/debian/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Boot</title>
-      <link>https://gjolly.fr/tags/boot/</link>
-      <pubDate>Sat, 26 Apr 2025 11:10:00 +0000</pubDate>
-      <guid>https://gjolly.fr/tags/boot/</guid>
       <description></description>
     </item>
     <item>
