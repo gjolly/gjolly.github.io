@@ -302,10 +302,6 @@ In the meantime, there is one fairly simple question that I would like to see an
 
 And if the answer is yes, what additional trust assumptions does this introduce, and how much visibility do we actually have into the security of the infrastructure on which these guarantees depend?
 
----
-
-## Footnotes
-
 [^1]: The Confidential Computing Consortium defines Confidential Computing in [A Technical Analysis of Confidential Computing, section 2](https://confidentialcomputing.io/wp-content/uploads/sites/10/2023/04/CCC-A-Technical-Analysis-of-Confidential-Computing-v1.2_updated_2022-11-02.pdf#page=5) as “the protection of data in use by performing computation in a hardware-based, attested Trusted Execution Environment.” This article focuses specifically on confidential virtual machines.
 
 [^2]: [AMD SEV-SNP Firmware ABI Specification, Publication 56860](https://www.amd.com/content/dam/amd/en/documents/developer/56860.pdf).
