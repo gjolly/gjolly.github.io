@@ -5,10 +5,16 @@
     <loc>https://gjolly.fr/blog/</loc>
     <lastmod>2026-12-26T16:50:26+01:00</lastmod>
   </url><url>
+    <loc>https://gjolly.fr/tags/confidential-computing/</loc>
+    <lastmod>2026-12-26T16:50:26+01:00</lastmod>
+  </url><url>
     <loc>https://gjolly.fr/blog/cc-and-silicon-vendor-trust/</loc>
     <lastmod>2026-12-26T16:50:26+01:00</lastmod>
   </url><url>
     <loc>https://gjolly.fr/</loc>
+    <lastmod>2026-12-26T16:50:26+01:00</lastmod>
+  </url><url>
+    <loc>https://gjolly.fr/tags/</loc>
     <lastmod>2026-12-26T16:50:26+01:00</lastmod>
   </url><url>
     <loc>https://gjolly.fr/tags/boot/</loc>
@@ -21,9 +27,6 @@
     <lastmod>2026-12-20T10:00:00+00:00</lastmod>
   </url><url>
     <loc>https://gjolly.fr/tags/nixos/</loc>
-    <lastmod>2026-12-20T10:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://gjolly.fr/tags/</loc>
     <lastmod>2026-12-20T10:00:00+00:00</lastmod>
   </url><url>
     <loc>https://gjolly.fr/tags/uefi/</loc>
@@ -46,9 +49,6 @@
   </url><url>
     <loc>https://gjolly.fr/tags/usb/</loc>
     <lastmod>2026-04-30T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://gjolly.fr/tags/confidential-computing/</loc>
-    <lastmod>2026-01-21T17:30:00+00:00</lastmod>
   </url><url>
     <loc>https://gjolly.fr/blog/ek-cvm-binding/</loc>
     <lastmod>2026-01-21T17:30:00+00:00</lastmod>
