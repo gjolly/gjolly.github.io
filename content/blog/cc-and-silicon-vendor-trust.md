@@ -1,6 +1,7 @@
 ---
 title: "Confidential Computing and Trusting the Silicon Vendor"
 date: 2026-12-26T16:50:26+01:00
+tags: ["Confidential Computing"]
 showtoc: false
 ---
 Confidential Computing (CC) is the marketing name given to a set of technologies that allow a remote user to use a system without having to trust its administrator.[^1]
